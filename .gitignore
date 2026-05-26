@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+gpt2_weight_inspection/figures/*.png
+gpt2_weight_inspection/figures/*.csv
